@@ -50,7 +50,8 @@ func createOperationParser() (transactions.DataFieldParser, error) {
 	}
 
 	arguments := &datafield.ArgsOperationDataFieldParser{
-		Marshalizer: marshalizer,
+		AddressLength: 32,
+		Marshalizer:   marshalizer,
 	}
 
 	return datafield.NewOperationDataFieldParser(arguments)
@@ -149,7 +150,7 @@ func (tm *txsModifier) prepareTxForIndexing(tx *data.Transaction) error {
 		return err
 	}
 
-	res := tm.operationDataParser.Parse(tx.Data, sndAddr, rcvAddr, 3, 0)
+	res := tm.operationDataParser.Parse(tx.Data, sndAddr, rcvAddr, 3, tx.Epoch)
 
 	// TODO uncomment this when create index `operations`
 	// tx.Type = string(transaction.TxTypeNormal)
