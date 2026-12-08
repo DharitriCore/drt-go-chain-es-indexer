@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4
-	github.com/DharitriCore/drt-go-chain-es-indexer v0.0.0-20261207113342-aff131b067d5
+	github.com/DharitriCore/drt-go-chain-es-indexer v0.0.0-20261208060157-5ac8c95e506c
 	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b
 	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261203131428-0cad233e2e3d
 	github.com/elastic/go-elasticsearch/v7 v7.12.0
