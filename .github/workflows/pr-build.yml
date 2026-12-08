@@ -3,7 +3,7 @@ name: Go build
 
 on:
   push:
-    branches: [  drt/drwa/only-for-tools-import, feat/*, rc/* ]
+    branches: [  main, feat/*, rc/* ]
   pull_request:
     branches: [ main, feat/*, rc/* ]
 

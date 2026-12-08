@@ -2,9 +2,9 @@ name: Tests
 
 on:
   push:
-    branches: [ drt/drwa/only-for-tools-import, feat/*, rc/* ]
+    branches: [ main, feat/*, rc/* ]
   pull_request:
-    branches: [ drt/drwa/only-for-tools-import, feat/*, rc/* ]
+    branches: [ main, feat/*, rc/* ]
 
 jobs:
   test:
