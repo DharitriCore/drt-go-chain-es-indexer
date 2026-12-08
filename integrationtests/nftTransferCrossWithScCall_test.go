@@ -55,7 +55,7 @@ func TestNFTTransferCrossShardWithScCall(t *testing.T) {
 		GasPrice:       1000000000,
 		SndAddr:        decodeAddress(address1),
 		RcvAddr:        decodeAddress(address2),
-		Data:           []byte("DCDTNFTTransfer@4d45584641524d2d636362323532@078b@0347543e5b59c9be8670@000000000000000005005754e4f6ba0b94efd71a0e4dd4814ee24e5f75297ceb@636c61696d52657761726473"),
+		Data:           []byte("DCDTNFTTransfer@4d4f414641524d2d636362323532@078b@0347543e5b59c9be8670@000000000000000005005754e4f6ba0b94efd71a0e4dd4814ee24e5f75297ceb@636c61696d52657761726473"),
 		PrevTxHash:     txHash,
 		OriginalTxHash: txHash,
 	}
@@ -66,7 +66,7 @@ func TestNFTTransferCrossShardWithScCall(t *testing.T) {
 		RcvAddr:  decodeAddress(address1),
 		GasLimit: 5000000,
 		GasPrice: 1000000000,
-		Data:     []byte("DCDTNFTTransfer@4d45584641524d2d636362323532@078b@0347543e5b59c9be8670@00000000000000000500a7a02771aa07090e607f02b25f4d6d241bff32b990a2@636c61696d52657761726473"),
+		Data:     []byte("DCDTNFTTransfer@4d4f414641524d2d636362323532@078b@0347543e5b59c9be8670@00000000000000000500a7a02771aa07090e607f02b25f4d6d241bff32b990a2@636c61696d52657761726473"),
 		Value:    big.NewInt(0),
 	}
 

@@ -1,5 +1,5 @@
 {
-  "data": "RVNEVFRyYW5zZmVyQDU0NDc0ZTJkMzgzODYyMzgzMzY2QDBh",
+  "data": "RENEVFRyYW5zZmVyQDU0NDc0ZTJkMzgzODYyMzgzMzY2QDBh",
   "signature": "",
   "fee": "137660000000000",
   "dcdtValues": [
@@ -12,7 +12,7 @@
     1e-17
   ],
   "gasUsed": 500000,
-  "miniBlockHash": "d0f273198e773465908be139872605d93e86115b6320f9b34edb6a5e38668989",
+  "miniBlockHash": "cf96cc695c7014d89da8d47b337754a8285c6f8b9c99535ac315ade4fd842484",
   "senderShard": 2,
   "tokens": [
     "TGN-88b83f"

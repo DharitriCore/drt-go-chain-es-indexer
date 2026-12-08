@@ -1,6 +1,8 @@
 github.com/BurntSushi/toml v1.5.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
 github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4 h1:mS5SudCDV57/8sZwR9U6lklIDJbVPgEF5MI+qxcZUSA=
 github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4/go.mod h1:3MnnhhYGK+7OPstEotK4c1dgUyVN+lb1y6xvs/2Yj1c=
+github.com/DharitriCore/drt-go-chain-es-indexer v0.0.0-20261208060157-5ac8c95e506c h1:6Zeqn6glC1PfyEGzHhy8kGEP4ZawETt1kUt0of+0fjc=
+github.com/DharitriCore/drt-go-chain-es-indexer v0.0.0-20261208060157-5ac8c95e506c/go.mod h1:xItdnHRqnolOlb3+o6KYsRB8nAHrBWoxk9Adkf0q4wc=
 github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b h1:1vPZXxFbb+ip2/AaIUT37eFfm91jKNtD/Qn5LESbE+g=
 github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b/go.mod h1:uPPKRRhirePOV9mUR2Hrg60Wtt/2M45pa+gDZ/0q/Cc=
 github.com/cpuguy83/go-md2man/v2 v2.0.7 h1:zbFlGlXEAKlwXpmvle3d8Oe3YnkKIK4xSRTd3sHPnBo=

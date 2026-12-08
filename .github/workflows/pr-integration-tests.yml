@@ -1,7 +1,7 @@
 name: Integration tests
 on:
   push:
-    branches: [ main, feat/*, rc/* ]
+    branches: [ drt/drwa/only-for-tools-import, feat/*, rc/* ]
   pull_request:
     branches: [ main, feat/*, rc/* ]
 
