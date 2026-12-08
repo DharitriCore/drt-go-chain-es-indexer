@@ -1,26 +1,26 @@
-module github.com/multiversx/drt-go-chain-es-indexer/tools/clusters-checker
+module github.com/DharitriCore/drt-go-chain-es-indexer/tools/clusters-checker
 
-go 1.17
+go 1.26.11
 
 require (
+	github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4
+	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b
 	github.com/elastic/go-elasticsearch/v7 v7.12.0
-	github.com/multiversx/drt-go-chain-core v1.1.30
-	github.com/multiversx/drt-go-chain-logger v1.0.11
-	github.com/pelletier/go-toml v1.9.3
-	github.com/tidwall/gjson v1.14.0
-	github.com/urfave/cli v1.22.5
+	github.com/pelletier/go-toml v1.9.5
+	github.com/tidwall/gjson v1.21.3
+	github.com/urfave/cli v1.22.17
 )
 
 require (
-	github.com/cpuguy83/go-md2man/v2 v2.0.0-20190314233015-f79a8a8ca69d // indirect
+	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
 	github.com/denisbrodbeck/machineid v1.0.1 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
-	github.com/golang/protobuf v1.5.2 // indirect
-	github.com/mr-tron/base58 v1.2.0 // indirect
-	github.com/russross/blackfriday/v2 v2.0.1 // indirect
-	github.com/shurcooL/sanitized_anchor_name v1.0.0 // indirect
-	github.com/tidwall/match v1.1.1 // indirect
-	github.com/tidwall/pretty v1.2.0 // indirect
-	golang.org/x/sys v0.2.0 // indirect
-	google.golang.org/protobuf v1.26.0 // indirect
+	github.com/golang/protobuf v1.5.4 // indirect
+	github.com/mr-tron/base58 v1.3.0 // indirect
+	github.com/russross/blackfriday/v2 v2.1.0 // indirect
+	github.com/tidwall/match v1.2.0 // indirect
+	github.com/tidwall/pretty v1.3.1 // indirect
+	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	google.golang.org/protobuf v1.36.11 // indirect
 )

@@ -206,7 +206,7 @@ func (bc *balanceChecker) getLasTimeWhenBalanceWasChanged(identifier, address st
 		return 0, ""
 	}
 
-	return txResponse.Hits.Hits[0].Source.Timestamp, txResponse.Hits.Hits[0].ID
+	return time.Duration(txResponse.Hits.Hits[0].Source.Timestamp), txResponse.Hits.Hits[0].ID
 }
 
 func (bc *balanceChecker) getBalancesFromProxy(address string) (map[string]string, error) {
