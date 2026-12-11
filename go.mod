@@ -6,7 +6,7 @@ require (
 	github.com/DharitriCore/drt-go-chain-communication v0.0.0-20261204065305-bb0083df5f2d
 	github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4
 	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b
-	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261203131428-0cad233e2e3d
+	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c
 	github.com/elastic/go-elasticsearch/v7 v7.12.0
 	github.com/gin-contrib/cors v1.7.7
 	github.com/gin-gonic/gin v1.12.0
